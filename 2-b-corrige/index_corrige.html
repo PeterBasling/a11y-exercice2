@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<title>Page corrigée - Exercice blanc n°2 - Le stockage de l'information - Certification « Développer des sites web accessibles et conformes au RGAA » - Access42</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!--[if (IEMobile)]><meta http-equiv="cleartype" content="on" /><![endif]-->
+		<meta name="pinterest" content="nopin" />
+		<meta name="robots" content="noindex,follow"/>
+		<!-- AccessStyle -->
+		<link rel="stylesheet" href="css/styles.css" type="text/css" media="screen" />
+	</head>
+
+	<body class="a42-as">
+		<div id="screen" class="a42-wrapper">
+			<!-- Exercice 1 : La zone d'en-tête est implémentée dans un élément <header>, affecté du rôle "banner" -->
+			<header role="banner" class="a42-main-header a42-bgcolor-c4">
+				<div class="a42-container">
+					<div class="a42-main-tools a42-layout-alpha">
+						<div class="a42-main-tools_alpha">
+							<div class="a42-main-tools_alpha">
+								<!-- Exercice 1 : La zone de navigation par lien d'accès rapide est implémentée dans un élément <nav>, affecté du rôle "navigation".
+                				Lorsque plusieurs zones de navigation existent dans la page, il est préférable de les distinguer en les nommant au moyen d'une propriété aria-label. -->
+								<nav role="navigation" aria-label="Accès rapide"  class="a42-help a42-list-reset a42-list-inline a42-list-inline-fancy">
+								  	<!-- Exercice 1 : Le lien d'accès rapide est implémenté en haut de page. Il pointe vers la zone de contenu principal, généralement le <main>. 
+				                    Il peut être masqué par défaut et n'apparaitre qu'à la prise de focus.
+				                	-->
+									<span><a href="#main" class="a42-link-reset">Aller au contenu</a></span>
+								</nav>
+								<ul class="a42-list-reset a42-language">
+                                	<!-- Exercice 2 : ajout d'information au alt de l'image, pour préciser qu'il s'agit du lien actif -->
+									<li class="current"><a href="#"><img src="img/france.png" alt="version française - langue sélectionnée"/></a></li>
+									<li><a href="#" lang="es"><img src="img/espagne.png" alt="Versión en español"/></a></li>
+									<li><a href="#" lang="sv"><img src="img/sweden.png" alt="Svensk version"/></a></li>
+								</ul>	
+							</div>
+						</div>
+					</div>
+
+					<div class="a42-main-intro">
+						<h1 class="a42-title-maxi">Le stockage d'information</h1>
+						<div class="a42-main-intro_desc a42-text-great">
+							<p>Le stockage d'information sur un support électronique ou électromagnétique.</p>
+						</div>
+						<!-- Exercice 1 : La zone de navigation principale est implémentée dans un élément <nav>, affecté du rôle "navigation". Le bouton qui permet d'afficher la navigation est inclu dans la balise nav.-->
+						<nav role="navigation" class="a42-toc-container" aria-label="Menu principal">
+							<button class="menu-btn" aria-expanded="false" aria-controls="main-nav">
+								<!-- Exercice 2 : l'icône de menu est décorative, l'ajout de la propriété aria-hidden="true" permet de la masquer aux technologies d'assistance -->
+								<svg height="32px" id="Layer_1" style="enable-background:new 0 0 32 32;" version="1.1" viewBox="0 0 32 32" width="32px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"><path d="M4,10h24c1.104,0,2-0.896,2-2s-0.896-2-2-2H4C2.896,6,2,6.896,2,8S2.896,10,4,10z M28,14H4c-1.104,0-2,0.896-2,2  s0.896,2,2,2h24c1.104,0,2-0.896,2-2S29.104,14,28,14z M28,22H4c-1.104,0-2,0.896-2,2s0.896,2,2,2h24c1.104,0,2-0.896,2-2  S29.104,22,28,22z"/></svg>
+								Menu
+							</button>
+							<!-- Exercice 4 : Suppression de la propriété aria-hidden="true" -->
+							<div class="a42-toggle-content is-closed" id="main-nav">
+                                <!-- Exercice 2 : Les liens du menu de navigation sont structurés au moyen d'une liste -->
+								<ul id="menu" class="a42-toc">
+									<li>
+										<!-- Exercice 2 : Le nom accessible du lien de retour accueil est créé en identifant le svg contenu dans le lien comme une image porteuse d'information : ajout du role="img" et d'un aria-label. -->
+										<a href="/" class="a42-home-link"><svg class="svg-icon" viewbox="0 0 24 24" aria-label="Retour à l'accueil" role="img">
+											<path d="M10,20V14H14V20H19V12H22L12,3L2,12H5V20H10Z"></path>
+										</svg></a>
+									</li>
+									<li>
+										<a href="ged.html">La gestion électronique des documents</a>
+									</li>
+									<li>
+										<a href="confidentialite-donnees.html">La confidentialité des données</a>
+									</li>
+									<li>
+										<a href="serveur-reseau.html">Serveur de stockage en réseau</a>
+									</li>
+									<li>
+										<a href="stockage-optique-3d.html">Le stockage optique 3D</a>
+									</li>
+								</ul>
+							</div>
+						</nav>	
+					</div>
+				</div>
+			</header>
+
+			<div class="a42-main-container">
+				<div class="a42-container a42-clear">
+					<div id="a42-container-bis" class="a42-container-bis a42-clear">
+						<!-- Exercice 1 : La zone de contenu principal est implémentée dans un élément <main>, affecté du rôle "main".
+		                C'est cet élément qui est la cible du lien d'accès rapide. 
+			            Un attribut tabindex="-1" permet de synchroniser la reprise du focus avec la tabulation pour certains navigateur.
+			            -->
+						<main role="main" id="main" class="a42-page-content" tabindex="-1">
+
+							<!-- Exercice 1 : La zone de recherche est affectée du rôle "search". -->
+							<div role="search">
+								<div class="a42-search a42-bgcolor-c1">
+										<label for="search">Saisir les termes à rechercher sur le site</label>
+										<input type="text" id="search"/>
+										<button id="btn-search" class="a42-btn a42-btn-alpha a42-btn-alpha--ghost" ><span aria-hidden="true">🔍</span>Rechercher</button>
+								</div>
+							</div>	
+
+							<p><b>Le stockage d'information</b> est aujourd'hui assuré par un support d'information électronique, ou électromagnétique, qui, vu de l'utilisateur, peut être physique (disque dur, clé USB, etc.) ou virtuel (Internet dénommé le « nuage » (en anglais <span lang="en">cloud</span> voire en franglais « le cloud »), mais qui en l'état de la technologie est enregistré sur un support physique (SSD, disque dur, CD/DVD, bande magnétique, etc.). Ainsi, le terme de « dématérialisation » employé pour désigner le passage d'un support d'information papier à un support électronique est peu approprié, puisque ce dernier est lui aussi lié à du matériel.</p>
+
+							<p>Le choix de la méthode de stockage se fait selon plusieurs critères :</p>
+								<ul>
+									<li>la fréquence d'utilisation ;</li>
+									<li>les besoins capacitaires de l'information (taille) ;</li>
+									<li>la criticité de l'information (coût, sécurité) ;</li>
+									<li>la capacité de stockage et la vitesse d’accès à l'information.</li>
+								</ul>
+							
+							<p>L'évolution des techniques de stockage est rapide, et tend vers plus de capacité, plus de vitesse, plus de fiabilité, tout en étant moins cher à capacité équivalente. Les types de média sont variés et changent souvent. 
+							</p>
+
+							<h2>Classification des technologies de stockage</h2>
+
+							<p>Les technologies de stockages sont classées par génération :</p>
+
+							<ol>
+								<li>Première génération : Les supports physiques, avec la carte et le ruban perforé (obsolètes depuis la fin des années 90)&nbsp;;</li>
+								<li>Deuxième génération : Les supports magnétiques, comme la bande magnétique, sa petite sœur la cassette, le disque dur, la disquette&nbsp;;</li>
+								<li>Troisième génération : Les supports optiques, tels que le disque compact (CD, CD-R ou CD-RW), le DVD (DVD-Rom ou DVD-RW) ou le Blu-ray&nbsp;;</li>
+								<li>Quatrième génération : clé USB, carte SD et Carte microSD et surtout les SSD&nbsp;;</li>
+								<li>Cinquième génération : Le stockage en ligne, dépendant d'une connexion Internet, le « <span lang="en">Cloud</span> », la sauvegarde en ligne, le <span lang="en">Cold Storage</span> ou encore le stockage dans ce qu'on appelle le <span lang="en">Vault</span> (coffre-fort).</li>
+							</ol>
+
+
+							<!-- Exercice 2 : l'image du disque dur est masqué en ajoutant l'attribut alt vide alt="" -->
+							<img src="img/header-hard-drive.jpg" alt="" style="margin-bottom:15px"/>
+							
+							<!-- Exercice 2 : Ce texte est un titre de niveau 2 -->
+							<h2>Problématiques du stockage</h2>
+
+							<p>Au cours de son histoire, l'homme n'a cessé de produire de l'information. </p>
+							
+							<p>Du fait de leur constitution physique, tous les supports de stockage ont une durée de vie limitée, entraînant <b>un risque de perte d'information</b>. Pour s'en affranchir, il faut constamment les vérifier et recopier les données pour les sauvegarder sur des supports fiables. Une branche de la théorie de l'information permet de récupérer une altération partielle des données. Cette technique, dite des codes correcteurs, <b>est notamment utilisée dans les installations RAID. La redondance de l'information reste ainsi le seul rempart face au manque de fiabilité des supports.</b></p>
+
+
+							<p><strong>Le stockage n'est pas forcément synonyme d'archivage</strong> L’archivage de contenus électroniques est l’ensemble des actions, outils et méthodes mis en œuvre pour réunir, identifier, sélectionner, classer, détruire et conserver des contenus électroniques, sur un support sécurisé, dans le but de les exploiter et de les rendre accessibles dans le temps. <b>Le contenu archivé est considéré comme figé et ne peut donc être modifié.</b> (afin de servir de preuve en cas de litige par exemple). La durée de l’archivage est fonction de la valeur du contenu et porte le plus souvent sur du moyen ou long terme. <b>La conservation est l’ensemble des moyens mis en œuvre pour stocker, sécuriser, pérenniser, restituer, tracer, transférer voire détruire, les contenus électroniques archivés.</b></p>
+
+							<!-- Exercice 2 : Ce texte est un titre de niveau 3 -->
+							<h3 class="a42-title-gamma">La pérennité du stockage</h3>
+
+							<p>Une conversion dans un format pérenne doit être faite pour les documents qui sont versés dans le système d’archivage. Cette opération de conversion doit également être faite pour les informations descriptives et applicatives encapsulées. À cela sont également ajoutées et pris en compte, toutes les informations qui pourront permettre de tenir un historique sur les documents archivés, quant aux droits d’accès et/ou de confidentialité.</p>
+							<p>
+							En premier lieu, le SAE permettre la pérennité de la valeur des données archivées, en assurant qu’ils constitueront une preuve recevable en justice, et ce pendant toute la durée de conservation. La durée de conservation équivaut à celle de leur utilité sur le plan administratif par exemple (durée pouvant atteindre les cent ans, ou advitam æternam pour ce qui est des données à valeur patrimoniale ou à conservation permanente).</p>
+
+							<div class="share-block">
+								<button onclick="openDialog('dialog1', this)" class="a42-btn a42-btn-alpha a42-btn-alpha--warning share-btn"  id="btnReturn">
+									<!-- Exercice 2 : l'icône de menu est décorative, l'ajout de la propriété aria-hidden="true" permet de la masquer aux technologies d'assistance -->
+									<svg aria-hidden="true" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 507.45 507.45" style="enable-background:new 0 0 507.45 507.45;" xml:space="preserve"><g><g id="share-alt"><path d="M408,178.5c-20.4,0-38.25,7.65-51,20.4L175.95,94.35c2.55-5.1,2.55-12.75,2.55-17.85C178.5,33.15,145.35,0,102,0S25.5,33.15,25.5,76.5S58.65,153,102,153c20.4,0,38.25-7.65,51-20.4l181.05,104.55c-2.55,5.1-2.55,12.75-2.55,17.85c0,5.1,0,12.75,2.55,17.85L153,379.95c-12.75-12.75-30.6-20.4-51-20.4c-40.8,0-73.95,33.15-73.95,73.95S61.2,507.45,102,507.45s73.95-33.15,73.95-73.95c0-5.1,0-10.2-2.55-17.85L354.45,308.55c12.75,12.75,30.6,20.4,51,20.4c43.35,0,76.5-33.15,76.5-76.5C481.95,209.1,451.35,178.5,408,178.5z"/></g></g></svg>
+								Suivez-nous</button>
+							</div>	
+							<p class="a42-title-beta">Participez à notre grand sondage !</p>
+
+							<div id="msg-ok"></div>
+
+							<!--  Exercice 3 : 
+							Les étiquettes de tous les champs du formulaire sont définies au moyen d'éléments <label>, affectés d'attributs "for" dont la valeur correspond à l'id du champ. 
+                            Les indications de champs obligatoires sont faites au moyen d'astérisques dans les étiquettes, et d'un texte visible précédent qui définit l'astérisque.
+                            Les propriétés aria-required sont donc non obligatoires mais sont exploitées par le script JS pour la gestion des erreurs (NE PAS LES SUPPRIMER). -->
+							<form action="/" class="a42-form-big" id="form" novalidate>
+								<p class="a42-required">* champs obligatoires</p>
+								<p>
+									<label for="user-first-name">Prénom</label>
+									<!--  Exercice 3 : Des propriétés autocomplete sont définies sur les champs de saisie Prénom, nom et adresse email. -->
+									<input type="text" id="user-first-name" autocomplete="given-name" name="user-first-name" />
+								</p>
+								<p>
+									<label for="user-name">Nom <span class="a42-required">*</span></label>
+									<input type="text" id="user-name" aria-required="true" autocomplete="family-name" name="user-name"/>
+								</p>
+								<p>
+									<label for="user-email">Adresse <span lang="en">email</span><span class="a42-required">*</span></label>
+									<input type="email" id="user-email" name="user-email"  aria-required="true"  autocomplete="email" aria-describedby="help-message"/>
+								</p>
+								<!-- Exercice 2 : Ajout d'un passage de texte indiquant le format attendu. Ce passage de texte est lié au champ email par la propriété aria-describedby. -->
+								<span class="help-message" id="help-message"><sub><i>format : nomprenom@domain.com</i></sub></span>
+
+								<p>
+									<label for="message">Laissez un commentaire</label>
+									<textarea name="message" id="message" cols="30" rows="10"></textarea>
+								</p>
+
+								<!--  Exercice 3 : L'ensemble des cases à cocher est regroupé dans un élément <fieldset>.
+                                Le titre du regroupement est défini par l'élément <legend>. -->
+								<fieldset>
+									<legend>Quelle(s) génération(s) de stockage avez- vous utilisez au cour de votre vie&nbsp;?</legend>
+
+									<p>
+										<input type="checkbox" id="1gen-a" name="ever"> 
+										<label for="1gen-a">1re génération (carte et ruban perforés)</label>
+									</p>
+
+									<p>
+										<input type="checkbox" id="2gen-a" name="ever"> 
+										<label for="2gen-a">2e génération (disquettes, cassette, disque dur, ...)</label>
+									</p>
+									
+									<p>
+										<input type="checkbox" id="3gen-a" name="ever"> 
+										<label for="3gen-a">3e génération (CD, DVD, Blue-ray, ...)</label>
+									</p>
+
+									<p>
+										<input type="checkbox" id="4gen-a" name="ever"> 
+										<label for="4gen-a">4e génération (clé USB, carte SD, micro SD, SSD, ...)</label>
+									</p>
+									
+									<p>
+										<input type="checkbox" id="5gen-a" name="ever"> 
+										<label for="5gen-a">5e génération (<span lang="en">Cloud</span> ou autre solution en ligne)</label>
+									</p>
+
+								</fieldset>
+									
+								<!--  Exercice 3 : L'ensemble des cases à cocher est regroupé dans un élément <fieldset>.
+                                Le titre du regroupement est défini par l'élément <legend>. -->
+								<fieldset>
+									<legend>Quelle(s) génération(s) de stockage utilisez-vous au quotidien&nbsp;?</legend>
+
+									<p>
+										<input type="checkbox" id="1gen-b" name="current"> 
+										<label for="1gen-b">1re génération (carte et ruban perforés)</label>
+									</p>
+
+									<p>
+										<input type="checkbox" id="2gen-b" name="current"> 
+										<label for="2gen-b">2e génération (disquettes, cassette, disque dur, ...)</label>
+									</p>
+									
+									<p>
+										<input type="checkbox" id="3gen-b" name="current"> 
+										<label for="3gen-b">3e génération (CD, DVD, Blue-ray, ...)</label>
+									</p>
+
+									<p>
+										<input type="checkbox" id="4gen-b" name="current"> 
+										<label for="4gen-b">4e génération (clé USB, carte SD, micro SD, SSD, ...)</label>
+									</p>
+									
+									<p>
+										<input type="checkbox" id="5gen-b" name="current"> 
+										<label for="5gen-b">5e génération (<span lang="en">Cloud</span> ou autre solution en ligne)</label>
+									</p>
+								</fieldset>
+
+								<p>
+									<!--  Exercice 3 : La propriété aria-label est supprimé du bouton, son contenu ne reprenait pas le nom visible. -->
+									<input type="submit" value="Répondre à l'enquête" id="sendBtn" />
+								</p>
+
+							</form>
+
+							<div class="onoff">
+								<div id="table1">
+									<!-- Exercice 2 : Le texte "Résultats de l'enquête" est intégré dans un élément <caption>, ajouté en tant qu'enfant direct de la balise <table>. -->
+									<table class="a42-table-fixed">
+										<caption>Résultats de l'enquête</caption>
+										<thead>
+											<tr>
+												<!-- Exercice 2 : Les en-têtes de colonnes sont implémentées dans des éléments <th>, affectés de l'attribut scope="col" -->
+												<td></td>
+												<th scope="col">A déjà utilisé cette génération de stockage (en %)</th>
+												<th scope="col">Utilise quotiennement cette génération de stockage (en %)</th>
+											</tr>
+										</thead>
+										<tr>
+											<!-- Exercice 2 : Les en-têtes de lignes sont implémentées dans des éléments <th>, affectés de l'attribut scope="row" -->
+											<th scope="row">1re génération</th>
+											<td>3</td>
+											<td>0</td>
+										</tr>
+										<tr>
+											<th scope="row">2e génération</th>
+											<td>92</td>
+											<td>62</td>
+										</tr>
+										<tr>
+											<th scope="row">3e génération</th>
+											<td>100</td>
+											<td>37</td>
+										</tr>
+										<tr>
+											<th scope="row">4e génération</th>
+											<td>100</td>
+											<td>100</td>
+										</tr>
+										<tr>
+											<th scope="row">5e génération</th>
+											<td>95</td>
+											<td>89</td>
+										</tr>
+									</table>
+									<div class="a42-bgcolor-c1 a42-resultats-tableau">
+										<button id="btn-resultats" class="a42-btn a42-btn-skeleton a42-btn-skeleton--focus">Voir le nombre de répondants actuels</button>
+										<!--  Exercice 4 : Ajout des propriétés aria-live="polite" aria-atomic="true" pour permettre la restitution par les lecteurs d'écrans -->
+									<p id="results-search" aria-live="polite" aria-atomic="true"></p>
+									</div>
+								</div>
+							</div>
+
+							<div>
+								<h2>Ailleurs sur le web</h2>
+                                <!-- Exercice 2 : Les liens de la section "Ailleurs sur le web" sont structurés au moyen d'une liste -->
+								<ul class="a42-list-reset">
+									<li>
+										<!-- Exercice 2 : Suppression de la propriété aria-label des liens de la section "Ailleurs sur le web" car le contenu ne reprend pas le nom visible. -->
+										<a href="http://www.redhat.com/fr/technologies/storage" class="a42-btn a42-btn-skeleton">
+											<span class="a42-btn-flex">
+												<span class="a42-btn-flex_content">
+													<span class="a42-btn-flex_child">
+														<b class="a42-btn_title">Open Source et stockage de logiciels</b>
+													</span>
+												</span>
+											</span>
+										</a>
+									</li>
+									<li>
+										<a href="http://www.stockageenligne.info/comparatif-stockage-cloud/" class="a42-btn a42-btn-skeleton">
+											<span class="a42-btn-flex">
+												<span class="a42-btn-flex_content">
+													<span class="a42-btn-flex_child">
+														<b class="a42-btn_title">Stockage en ligne sur le cloud</b>
+													</span>
+												</span>
+											</span>
+										</a>
+									</li>
+									<li>
+										<a href="http://leblogdulapin.fr/le-stockage-des-donnees/" class="a42-btn a42-btn-skeleton">
+											<span class="a42-btn-flex">
+												<span class="a42-btn-flex_content">
+													<span class="a42-btn-flex_child">
+														<b class="a42-btn_title">Présentation des différents moyen de stockage</b>
+													</span>
+												</span>
+											</span>
+										</a>
+									</li>
+								</ul>
+							</div>			
+						</main>
+					</div>
+						
+				</div>
+			</div>
+
+			<!-- Exercice 1 : La zone de pied de page est implémentée dans un élément <footer>, affecté du rôle "contentinfo". -->
+			<footer role="contentinfo" class="a42-main-footer">
+				<div class="a42-container">
+					<div class="a42-main-footer_col a42-credits">
+						<p class="a42-credits_title">
+							<b>Texte extrait et adapté de l'article &laquo;&nbsp;<a href="https://fr.wikipedia.org/wiki/Stockage_d'information">Stockage d'information</a>&nbsp;&raquo; de l'encyclopédie Wikipédia</b>
+							<br />(le 07/04/2021)
+						</p>
+						
+					</div>
+				</div>
+			</footer>
+
+		</div>
+	<!-- Exercice 4 : Ajout des proprétés aria-labelledby="dialog1_title", aria-modal="true" et role="dialog".
+	Suppression de la propriété aria-hidden="true" -->
+		<div role="dialog" id="dialog1" aria-labelledby="dialog1_title" aria-modal="true" class="hidden">
+		
+		<!-- Exercice 2 : Au sein d'une fenêtre modale, la hiérarchie des titres reprend au début puisque l'utilisateur entre dans un nouveau contexte de la page. Ce texte est dont un titre de niveau 1. -->
+		<h1 id="dialog1_title" class="dialog-title">Suivez-nous</h1>
+		<button onclick="closeDialog(this)" class="close-btn"><span class="sr-only">fermer</span></button>
+           <!-- Exercice 2 : Les liens des réseaux sociaux sont structurés au moyen d'une liste -->
+			 <ul class="a42-contact">
+				<li>
+					<!-- Exercice 2 : Les noms accessibles des réseaux sociaux sont créés identifant les svg contenus dans chaque lien comme des images porteuses d'information : ajout du role="img" et d'un aria-label pertinent sur chaque svg. -->
+					<a href="https://twitter.com/">
+						<svg role="img" aria-label="Compte Twitter" viewBox="0 0 30 24" xmlns="http://www.w3.org/2000/svg">
+							<path d="m9.5 24a17.1 17.1 0 0 0 17.3-17.2 1.9 1.9 0 0 0 -.1-.8 11.8 11.8 0 0 0 3.1-3.2 14 14 0 0 1 -3.5 1 6.6 6.6 0 0 0 2.7-3.4 13.2 13.2 0 0 1 -3.9 1.5 6 6 0 0 0 -4.4-1.9 6.1 6.1 0 0 0 -6.1 6.1 5.9 5.9 0 0 0 .2 1.3 16.8 16.8 0 0 1 -12.5-6.3 6.2 6.2 0 0 0 -.8 3.1 5.8 5.8 0 0 0 2.7 5 5.4 5.4 0 0 1 -2.8-.8 6.1 6.1 0 0 0 4.9 6l-1.6.2h-1.2a6.3 6.3 0 0 0 5.7 4.2 12.4 12.4 0 0 1 -7.5 2.6h-1.5a17.4 17.4 0 0 0 9.3 2.6"/>
+						</svg>
+					</a>
+				</li>
+				<li>
+					<a href="https://www.linkedin.com/">
+						<svg role="img" aria-label="Compte LinkedIn" viewBox="0 0 30 24" xmlns="http://www.w3.org/2000/svg">
+							<path d="m25.2 0h-20.4a1.8 1.8 0 0 0 -1.8 1.7v20.6a1.8 1.8 0 0 0 1.8 1.7h20.4a1.8 1.8 0 0 0 1.8-1.7v-20.6a1.8 1.8 0 0 0 -1.8-1.7zm-15.1 20.5h-3.5v-11.5h3.5zm-1.8-13.1a2 2 0 0 1 -2-2 2 2 0 0 1 2-2.1 2.1 2.1 0 0 1 2.1 2.1 2 2 0 0 1 -2.1 2zm15.2 13.1h-3.6v-5.6c0-1.3 0-3.1-1.9-3.1s-2.1 1.5-2.1 3v5.7h-3.5v-11.5h3.4v1.6a3.9 3.9 0 0 1 3.4-1.9c3.6 0 4.3 2.4 4.3 5.5z" fill="#1d1d1b"/>
+						</svg>
+					</a>
+				</li>
+				<li>
+					<a href="http://eepurl.com/dgHY2b" lang="en">
+						<svg role="img" aria-label="Compte Newsletter" xmlns="http://www.w3.org/2000/svg" width="29.1" height="21" viewBox="0 0 29.1 21" class="a42-icon-newsletter">
+							<g><g id="ae01af33-9b93-412d-8a0f-378d554b35aa" data-name="icon-newsletter"><path d="M21.2,5.2V0H20V1.1a13.1,13.1,0,0,1-9.1,4v7.7a12.6,12.6,0,0,1,9.1,4v1h1.2V12.7a3.9,3.9,0,0,0,3.2-3.8A3.7,3.7,0,0,0,21.2,5.2Zm0,6.3V6.4a2.6,2.6,0,0,1,2,2.5A2.6,2.6,0,0,1,21.2,11.5Z"></path><path d="M8.4,13.1H9.7V4.6H4.2A4.2,4.2,0,0,0,0,8.9a4.3,4.3,0,0,0,3.6,4.2l1.9,6.2a2.6,2.6,0,0,0,1.1,1.4,2.7,2.7,0,0,0,1.2.3h.7a2,2,0,0,0,1.4-1.4,2.7,2.7,0,0,0-.2-2.3A6.3,6.3,0,0,1,8.4,13.1Z"></path><rect x="26.1" y="8.3" width="3" height="1.21"></rect><rect x="24.4" y="4.2" width="3" height="1.21" transform="translate(4.2 19.7) rotate(-45)"></rect><rect x="25.3" y="11.4" width="1.2" height="3.03" transform="translate(-1.6 22.1) rotate(-45)"></rect></g></g>
+						</svg>
+					</a>
+				</li>
+				<li>
+					<a href="mailto:bonjour@access42.net">
+						<svg role="img" aria-label="Envoyer un email à Access42" xmlns="http://www.w3.org/2000/svg">
+							 <path d="M 0.96367729,0.96367729 H 27.946643 V 20.787897 H 0.96367729 Z m 0,0 L 13.078478,13.078478 q 1.376681,1.101345 2.753363,0 L 27.946643,0.96367729 M 0.96367729,20.787897 10.875787,10.875787 m 7.158746,0 9.91211,9.91211" style="fill:none;stroke:#000000;stroke-width:1.92735457" />
+						</svg>
+					</a>
+				</li>
+			</ul>
+		</div>
+
+		<script src="js/assets/utils.js" type="text/javascript"></script>
+		<script src="js/dialog.js" type="text/javascript"></script>
+		<script src="js/disclosure.js" type="text/javascript"></script>
+		<script src="js/resultats.js" type="text/javascript"></script>
+		<script src="js/form.js" type="text/javascript"></script>
+
+		<script>
+			document.getElementById('menu').addEventListener("click", function(event){
+			  event.preventDefault()
+			});
+		</script>
+	</body>
+</html>	
