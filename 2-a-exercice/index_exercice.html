@@ -13,16 +13,25 @@
 
 	<body class="a42-as">
 		<div id="screen" class="a42-wrapper">
-			<div class="a42-main-header a42-bgcolor-c4">
+			<!-- Exercice 1 : La zone d'en-tête est implémentée dans un élément <header>, affecté du rôle "banner" -->
+			<header role="banner" class="a42-main-header a42-bgcolor-c4">
 				<div class="a42-container">
 					<div class="a42-main-tools a42-layout-alpha">
 						<div class="a42-main-tools_alpha">
 							<div class="a42-main-tools_alpha">
+								<!-- Exercice 1 : La zone de navigation par lien d'accès rapide est implémentée dans un élément <nav>, affecté du rôle "navigation".
+                				Lorsque plusieurs zones de navigation existent dans la page, il est préférable de les distinguer en les nommant au moyen d'une propriété aria-label. -->
+								<nav role="navigation" aria-label="Accès rapide"  class="a42-help a42-list-reset a42-list-inline a42-list-inline-fancy">
+									<!-- Exercice 1 : Le lien d'accès rapide est implémenté en haut de page. Il pointe vers la zone de contenu principal, généralement le <main>.
+                                  Il peut être masqué par défaut et n'apparaitre qu'à la prise de focus.
+                                  -->
+									<span><a href="#main" class="a42-link-reset">Aller au contenu</a></span>
+								</nav>
 								<ul class="a42-list-reset a42-language">
 									<li class="current"><a href="#"><img src="img/france.png" alt="version française"/></a></li>
 									<li><a href="#" lang="es"><img src="img/espagne.png" alt="Versión en español"/></a></li>
 									<li><a href="#" lang="sv"><img src="img/sweden.png" alt="Svensk version"/></a></li>
-								</ul>	
+								</ul>
 							</div>
 						</div>
 					</div>
@@ -32,7 +41,8 @@
 						<div class="a42-main-intro_desc a42-text-great">
 							<p>Le stockage d'information sur un support électronique ou électromagnétique.</p>
 						</div>
-						<div class="a42-toc-container">
+						<!-- Exercice 1 : La zone de navigation principale est implémentée dans un élément <nav>, affecté du rôle "navigation". Le bouton qui permet d'afficher la navigation est inclu dans la balise nav.-->
+						<nav role="navigation" class="a42-toc-container" aria-label="Menu principal">
 							<button data-visible="false" class="menu-btn" aria-controls="main-nav">
 								<svg height="32px" id="Layer_1" style="enable-background:new 0 0 32 32;" version="1.1" viewBox="0 0 32 32" width="32px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M4,10h24c1.104,0,2-0.896,2-2s-0.896-2-2-2H4C2.896,6,2,6.896,2,8S2.896,10,4,10z M28,14H4c-1.104,0-2,0.896-2,2  s0.896,2,2,2h24c1.104,0,2-0.896,2-2S29.104,14,28,14z M28,22H4c-1.104,0-2,0.896-2,2s0.896,2,2,2h24c1.104,0,2-0.896,2-2  S29.104,22,28,22z"/></svg>
 								Menu
@@ -46,17 +56,22 @@
 									<a href="stockage-optique-3d.html">Le stockage optique 3D</a>
 								</div>
 							</div>
-						</div>	
+						</nav>
 					</div>
 				</div>
-			</div>
+			</header>
 
 			<div class="a42-main-container">
 				<div class="a42-container a42-clear">
 					<div id="a42-container-bis" class="a42-container-bis a42-clear">
-					
-						<div class="a42-page-content" tabindex="-1">
 
+						<!-- Exercice 1 : La zone de contenu principal est implémentée dans un élément <main>, affecté du rôle "main".
+		                C'est cet élément qui est la cible du lien d'accès rapide.
+			            Un attribut tabindex="-1" permet de synchroniser la reprise du focus avec la tabulation pour certains navigateur.
+			            -->
+						<main role="main" id="main" class="a42-page-content" tabindex="-1">
+
+							<!-- Exercice 1 : La zone de recherche est affectée du rôle "search". -->
 							<div role="search">
 								<div class="a42-search a42-bgcolor-c1">
 									<label>Saisir les termes à rechercher sur le site</label>
@@ -282,13 +297,14 @@
 									</a>
 								</div>
 							</div>			
-						</div>
+						</main>
 					</div>
 						
 				</div>
 			</div>
 
-			<div class="a42-main-footer">
+		<!-- Exercice 1 : La zone de pied de page est implémentée dans un élément <footer>, affecté du rôle "contentinfo". -->
+		<footer role="contentinfo" class="a42-main-footer">
 				<div class="a42-container">
 					<div class="a42-main-footer_col a42-credits">
 						<p class="a42-credits_title">
@@ -298,9 +314,9 @@
 						
 					</div>
 				</div>
-			</div>
+			</footer>
 
-		</div>
+		</header>
 
 		<div id="dialog1" class="hidden" aria-hidden="true">
 		  <p id="dialog1_title" class="dialog-title a42-title-gamma">Suivez-nous</p>
