@@ -285,7 +285,8 @@
 								<!-- Exercice 2 : Les liens de la section "Ailleurs sur le web" sont structurés au moyen d'une liste -->
 								<ul class="a42-list-reset">
 									<li>
-										<a aria-label="voir d'autres articles sur le web" href="http://www.redhat.com/fr/technologies/storage" class="a42-btn a42-btn-skeleton">
+										<!-- Exercice 2 : Suppression de la propriété aria-label des liens de la section "Ailleurs sur le web" car le contenu ne reprend pas le nom visible. -->
+										<a href="http://www.redhat.com/fr/technologies/storage" class="a42-btn a42-btn-skeleton">
 											<span class="a42-btn-flex">
 												<span class="a42-btn-flex_content">
 													<span class="a42-btn-flex_child">
@@ -296,7 +297,7 @@
 										</a>
 									</li>
 									<li>
-										<a aria-label="voir d'autres articles sur le web" href="http://www.stockageenligne.info/comparatif-stockage-cloud/" class="a42-btn a42-btn-skeleton">
+										<a href="http://www.stockageenligne.info/comparatif-stockage-cloud/" class="a42-btn a42-btn-skeleton">
 											<span class="a42-btn-flex">
 												<span class="a42-btn-flex_content">
 													<span class="a42-btn-flex_child">
@@ -307,7 +308,7 @@
 										</a>
 									</li>
 									<li>
-										<a aria-label="voir d'autres articles sur le web" href="http://leblogdulapin.fr/le-stockage-des-donnees/" class="a42-btn a42-btn-skeleton">
+										<a href="http://leblogdulapin.fr/le-stockage-des-donnees/" class="a42-btn a42-btn-skeleton">
 											<span class="a42-btn-flex">
 												<span class="a42-btn-flex_content">
 													<span class="a42-btn-flex_child">
@@ -345,32 +346,33 @@
 			<h1 id="dialog1_title" class="dialog-title">Suivez-nous</h1>
 		  <button onclick="closeDialog(this)" class="close-btn"><span class="sr-only">fermer</span></button>
 			<!-- Exercice 2 : Les liens des réseaux sociaux sont structurés au moyen d'une liste -->
-			 <ul class="a42-contact">
-			 	<li>
+			<ul class="a42-contact">
+				<li>
+					<!-- Exercice 2 : Les noms accessibles des réseaux sociaux sont créés identifant les svg contenus dans chaque lien comme des images porteuses d'information : ajout du role="img" et d'un aria-label pertinent sur chaque svg. -->
 					<a href="https://twitter.com/">
-						<svg viewBox="0 0 30 24" xmlns="http://www.w3.org/2000/svg">
+						<svg role="img" aria-label="Compte Twitter" viewBox="0 0 30 24" xmlns="http://www.w3.org/2000/svg">
 							<path d="m9.5 24a17.1 17.1 0 0 0 17.3-17.2 1.9 1.9 0 0 0 -.1-.8 11.8 11.8 0 0 0 3.1-3.2 14 14 0 0 1 -3.5 1 6.6 6.6 0 0 0 2.7-3.4 13.2 13.2 0 0 1 -3.9 1.5 6 6 0 0 0 -4.4-1.9 6.1 6.1 0 0 0 -6.1 6.1 5.9 5.9 0 0 0 .2 1.3 16.8 16.8 0 0 1 -12.5-6.3 6.2 6.2 0 0 0 -.8 3.1 5.8 5.8 0 0 0 2.7 5 5.4 5.4 0 0 1 -2.8-.8 6.1 6.1 0 0 0 4.9 6l-1.6.2h-1.2a6.3 6.3 0 0 0 5.7 4.2 12.4 12.4 0 0 1 -7.5 2.6h-1.5a17.4 17.4 0 0 0 9.3 2.6"/>
 						</svg>
 					</a>
 				</li>
-			 	<li>
+				<li>
 					<a href="https://www.linkedin.com/">
-						<svg viewBox="0 0 30 24" xmlns="http://www.w3.org/2000/svg">
+						<svg role="img" aria-label="Compte LinkedIn" viewBox="0 0 30 24" xmlns="http://www.w3.org/2000/svg">
 							<path d="m25.2 0h-20.4a1.8 1.8 0 0 0 -1.8 1.7v20.6a1.8 1.8 0 0 0 1.8 1.7h20.4a1.8 1.8 0 0 0 1.8-1.7v-20.6a1.8 1.8 0 0 0 -1.8-1.7zm-15.1 20.5h-3.5v-11.5h3.5zm-1.8-13.1a2 2 0 0 1 -2-2 2 2 0 0 1 2-2.1 2.1 2.1 0 0 1 2.1 2.1 2 2 0 0 1 -2.1 2zm15.2 13.1h-3.6v-5.6c0-1.3 0-3.1-1.9-3.1s-2.1 1.5-2.1 3v5.7h-3.5v-11.5h3.4v1.6a3.9 3.9 0 0 1 3.4-1.9c3.6 0 4.3 2.4 4.3 5.5z" fill="#1d1d1b"/>
 						</svg>
 					</a>
 				</li>
-			 	<li>
+				<li>
 					<a href="http://eepurl.com/dgHY2b" lang="en">
-						<svg xmlns="http://www.w3.org/2000/svg" width="29.1" height="21" viewBox="0 0 29.1 21" class="a42-icon-newsletter">
+						<svg role="img" aria-label="Compte Newsletter" xmlns="http://www.w3.org/2000/svg" width="29.1" height="21" viewBox="0 0 29.1 21" class="a42-icon-newsletter">
 							<g><g id="ae01af33-9b93-412d-8a0f-378d554b35aa" data-name="icon-newsletter"><path d="M21.2,5.2V0H20V1.1a13.1,13.1,0,0,1-9.1,4v7.7a12.6,12.6,0,0,1,9.1,4v1h1.2V12.7a3.9,3.9,0,0,0,3.2-3.8A3.7,3.7,0,0,0,21.2,5.2Zm0,6.3V6.4a2.6,2.6,0,0,1,2,2.5A2.6,2.6,0,0,1,21.2,11.5Z"></path><path d="M8.4,13.1H9.7V4.6H4.2A4.2,4.2,0,0,0,0,8.9a4.3,4.3,0,0,0,3.6,4.2l1.9,6.2a2.6,2.6,0,0,0,1.1,1.4,2.7,2.7,0,0,0,1.2.3h.7a2,2,0,0,0,1.4-1.4,2.7,2.7,0,0,0-.2-2.3A6.3,6.3,0,0,1,8.4,13.1Z"></path><rect x="26.1" y="8.3" width="3" height="1.21"></rect><rect x="24.4" y="4.2" width="3" height="1.21" transform="translate(4.2 19.7) rotate(-45)"></rect><rect x="25.3" y="11.4" width="1.2" height="3.03" transform="translate(-1.6 22.1) rotate(-45)"></rect></g></g>
 						</svg>
 					</a>
 				</li>
-			 	<li>
+				<li>
 					<a href="mailto:bonjour@access42.net">
-						<svg xmlns="http://www.w3.org/2000/svg">
-							 <path d="M 0.96367729,0.96367729 H 27.946643 V 20.787897 H 0.96367729 Z m 0,0 L 13.078478,13.078478 q 1.376681,1.101345 2.753363,0 L 27.946643,0.96367729 M 0.96367729,20.787897 10.875787,10.875787 m 7.158746,0 9.91211,9.91211" style="fill:none;stroke:#000000;stroke-width:1.92735457" />
+						<svg role="img" aria-label="Envoyer un email à Access42" xmlns="http://www.w3.org/2000/svg">
+							<path d="M 0.96367729,0.96367729 H 27.946643 V 20.787897 H 0.96367729 Z m 0,0 L 13.078478,13.078478 q 1.376681,1.101345 2.753363,0 L 27.946643,0.96367729 M 0.96367729,20.787897 10.875787,10.875787 m 7.158746,0 9.91211,9.91211" style="fill:none;stroke:#000000;stroke-width:1.92735457" />
 						</svg>
 					</a>
 				</li>
