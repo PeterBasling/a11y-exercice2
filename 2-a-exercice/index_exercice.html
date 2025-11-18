@@ -238,37 +238,40 @@
 
 							<div class="onoff">
 								<div id="table1">
-									<p>Résultats de l'enquête</p>
-									<table class="a42-table-fixed" role="presentation">
+									<!-- Exercice 2 : Le texte "Résultats de l'enquête" est intégré dans un élément <caption>, ajouté en tant qu'enfant direct de la balise <table>. -->
+									<table class="a42-table-fixed">
+										<caption>Résultats de l'enquête</caption>
 										<thead>
-											<tr>
-												<td></td>
-												<td><b>A déjà utilisé cette génération de stockage (en %)</b></td>
-												<td><b>Utilise quotidiennement cette génération de stockage (en %)</b></td>
-											</tr>
+										<tr>
+											<!-- Exercice 2 : Les en-têtes de colonnes sont implémentées dans des éléments <th>, affectés de l'attribut scope="col" -->
+											<td></td>
+											<th scope="col">A déjà utilisé cette génération de stockage (en %)</th>
+											<th scope="col">Utilise quotiennement cette génération de stockage (en %)</th>
+										</tr>
 										</thead>
 										<tr>
-											<td><b>1re génération</b></td>
+											<!-- Exercice 2 : Les en-têtes de lignes sont implémentées dans des éléments <th>, affectés de l'attribut scope="row" -->
+											<th scope="row">1re génération</th>
 											<td>3</td>
 											<td>0</td>
 										</tr>
 										<tr>
-											<td><b>2e génération</b></td>
+											<th scope="row">2e génération</th>
 											<td>92</td>
 											<td>62</td>
 										</tr>
 										<tr>
-											<td><b>3e génération</b></td>
+											<th scope="row">3e génération</th>
 											<td>100</td>
 											<td>37</td>
 										</tr>
 										<tr>
-											<td><b>4e génération</b></td>
+											<th scope="row">4e génération</th>
 											<td>100</td>
 											<td>100</td>
 										</tr>
 										<tr>
-											<td><b>5e génération</b></td>
+											<th scope="row">5e génération</th>
 											<td>95</td>
 											<td>89</td>
 										</tr>
