@@ -149,56 +149,60 @@
 
 							<div id="msg-ok"></div>
 
+							<!--  Exercice 3 :
+							Les étiquettes de tous les champs du formulaire sont définies au moyen d'éléments <label>, affectés d'attributs "for" dont la valeur correspond à l'id du champ.
+                            Les indications de champs obligatoires sont faites au moyen d'astérisques dans les étiquettes, et d'un texte visible précédent qui définit l'astérisque.
+                            Les propriétés aria-required sont donc non obligatoires mais sont exploitées par le script JS pour la gestion des erreurs (NE PAS LES SUPPRIMER). -->
 							<form action="/" class="a42-form-big" id="myForm" novalidate>
 
-								<div>
-									<label>Prénom</label>
+								<p>
+									<label for="user-first-name">Prénom</label>
 									<input type="text" id="user-first-name" name="user-first-name" />
-								</div>
-								<div>
-									<p class="label">Nom </p>
+								</p>
+								<p>
+									<label for="user-name">Nom </label>
 									<input type="text" id="user-name" name="user-name"/>
-								</div>
-								<div>
-									<p class="label" for="user-email">Adresse <span lang="en">email</span></p>
+								</p>
+								<p>
+									<label for="user-email">Adresse <span lang="en">email</span></label>
 									<input type="email" id="user-email" name="user-email"/>
-								</div>
+								</p>
 								<!-- Exercice 2 : Ajout d'un passage de texte indiquant le format attendu. Ce passage de texte est lié au champ email par la propriété aria-describedby. -->
 								<span class="help-message" id="help-message"><sub><i>format : nomprenom@domain.com</i></sub></span>
 
-								<div>
-									<p class="label">Laissez un commentaire</p>
+								<p>
+									<label for="message">Laissez un commentaire</label>
 									<textarea name="message" id="message" cols="30" rows="10"></textarea>
-								</div>
+								</p>
 
 								<!--  Exercice 3 : L'ensemble des cases à cocher est regroupé dans un élément <fieldset>.
                                 Le titre du regroupement est défini par l'élément <legend>. -->
 								<fieldset>
-									<legend>Quelle(s) génération(s) de stockage avez-vous utilisée(s) au cours de votre vie& ?</legend>
+									<legend>Quelle(s) génération(s) de stockage avez- vous utilisez au cour de votre vie&nbsp;?</legend>
 
 									<p>
-										<input type="checkbox" name="ever">
-										<span>1re génération (carte et ruban perforés)</span>
+										<input type="checkbox" id="1gen-a" name="ever">
+										<label for="1gen-a">1re génération (carte et ruban perforés)</label>
 									</p>
 
 									<p>
-										<input type="checkbox" name="ever">
-										<span>2e génération (disquettes, cassette, disque dur, ...)</span>
+										<input type="checkbox" id="2gen-a" name="ever">
+										<label for="2gen-a">2e génération (disquettes, cassette, disque dur, ...)</label>
 									</p>
 
 									<p>
-										<input type="checkbox" name="ever">
-										<span>3e génération (CD, DVD, Blue-ray, ...)</span>
+										<input type="checkbox" id="3gen-a" name="ever">
+										<label for="3gen-a">3e génération (CD, DVD, Blue-ray, ...)</label>
 									</p>
 
 									<p>
-										<input type="checkbox" name="ever">
-										<span>4e génération (clé USB, carte SD, micro SD, SSD, ...)</span>
+										<input type="checkbox" id="4gen-a" name="ever">
+										<label for="4gen-a">4e génération (clé USB, carte SD, micro SD, SSD, ...)</label>
 									</p>
 
 									<p>
-										<input type="checkbox" name="ever">
-										<span>5e génération (<span lang="en">Cloud</span> ou autre solution en ligne)</span>
+										<input type="checkbox" id="5gen-a" name="ever">
+										<label for="5gen-a">5e génération (<span lang="en">Cloud</span> ou autre solution en ligne)</label>
 									</p>
 
 								</fieldset>
@@ -206,31 +210,31 @@
 								<!--  Exercice 3 : L'ensemble des cases à cocher est regroupé dans un élément <fieldset>.
                                 Le titre du regroupement est défini par l'élément <legend>. -->
 								<fieldset>
-									<legend>Quelle(s) génération(s) de stockage utilisez-vous au quotidien ?</legend>
+									<legend>Quelle(s) génération(s) de stockage utilisez-vous au quotidien&nbsp;?</legend>
 
 									<p>
-										<input type="checkbox" name="current">
-										<span>1re génération (carte et ruban perforés)</span>
+										<input type="checkbox" id="1gen-b" name="current">
+										<label for="1gen-b">1re génération (carte et ruban perforés)</label>
 									</p>
 
 									<p>
-										<input type="checkbox" name="current">
-										<span>2e génération (disquettes, cassette, disque dur, ...)</span>
+										<input type="checkbox" id="2gen-b" name="current">
+										<label for="2gen-b">2e génération (disquettes, cassette, disque dur, ...)</label>
 									</p>
 
 									<p>
-										<input type="checkbox" name="current">
-										<span>3e génération (CD, DVD, Blue-ray, ...)</span>
+										<input type="checkbox" id="3gen-b" name="current">
+										<label for="3gen-b">3e génération (CD, DVD, Blue-ray, ...)</label>
 									</p>
 
 									<p>
-										<input type="checkbox"  name="current">
-										<span>4e génération (clé USB, carte SD, micro SD, SSD, ...)</span>
+										<input type="checkbox" id="4gen-b" name="current">
+										<label for="4gen-b">4e génération (clé USB, carte SD, micro SD, SSD, ...)</label>
 									</p>
 
 									<p>
-										<input type="checkbox" name="current">
-										<span>5e génération (<span lang="en">Cloud</span> ou autre solution en ligne)</span>
+										<input type="checkbox" id="5gen-b" name="current">
+										<label for="5gen-b">5e génération (<span lang="en">Cloud</span> ou autre solution en ligne)</label>
 									</p>
 								</fieldset>
 
