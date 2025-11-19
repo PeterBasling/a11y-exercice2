@@ -353,9 +353,12 @@
 				</div>
 			</footer>
 
-		</header>
+		</div>
 
-		<div id="dialog1" class="hidden" aria-hidden="true">
+		<!-- Exercice 4 : Ajout des proprétés aria-labelledby="dialog1_title", aria-modal="true" et role="dialog".
+        Suppression de la propriété aria-hidden="true" -->
+			<div role="dialog" id="dialog1" aria-labelledby="dialog1_title" aria-modal="true" class="hidden">
+
 			<!-- Exercice 2 : Au sein d'une fenêtre modale, la hiérarchie des titres reprend au début puisque l'utilisateur entre dans un nouveau contexte de la page. Ce texte est dont un titre de niveau 1. -->
 			<h1 id="dialog1_title" class="dialog-title">Suivez-nous</h1>
 		  <button onclick="closeDialog(this)" class="close-btn"><span class="sr-only">fermer</span></button>

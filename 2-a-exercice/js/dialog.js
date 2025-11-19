@@ -3,6 +3,7 @@
 *   https://www.w3.org/Consortium/Legal/2015/copyright-software-and-document
 */
 
+
 var aria = aria || {};
 
 aria.Utils = aria.Utils || {};
@@ -220,7 +221,7 @@ aria.Utils = aria.Utils || {};
     aria.Utils.remove(this.postNode);
     this.dialogNode.className = 'hidden';
     this.backdropNode.classList.remove('active');
-    
+
 
     // If a dialog was open underneath this one, restore its listeners.
     if (aria.OpenDialogList.length > 0) {
@@ -229,6 +230,9 @@ aria.Utils = aria.Utils || {};
     else {
       document.body.classList.remove(aria.Utils.dialogOpenClass);
     }
+    //Exercice 4 : À la fermeture de la modale, reprise de focus sur le bouton d'ouverture de la modale,
+    var btnReturn = document.getElementById("btnReturn");
+    btnReturn.focus();
   }; // end close
 
   /**
@@ -287,11 +291,13 @@ aria.Utils = aria.Utils || {};
     var dialog = new aria.Dialog(dialogId, focusAfterClosed, focusFirst);
   };
 
+
   window.closeDialog = function (closeButton) {
     var topDialog = aria.getCurrentDialog();
     if (topDialog.dialogNode.contains(closeButton)) {
       topDialog.close();
     }
+    btnReturn.focus();
   }; // end closeDialog
 
   window.replaceDialog = function (newDialogId, newFocusAfterClosed,
