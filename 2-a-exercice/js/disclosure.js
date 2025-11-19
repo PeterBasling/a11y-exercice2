@@ -6,7 +6,6 @@
 *
 *   Desc:   Checkbox widget that implements ARIA Authoring Practices
 *           for a menu of links
-*   Adapaté par Access42 
 */
 
 /*
@@ -33,7 +32,8 @@ ButtonExpand.prototype.init = function () {
     this.controlledNode = document.getElementById(id);
   }
 
-  this.domNode.setAttribute('data-visible', 'close');
+  // Exercice 4 : on force l'ajout de la propriété aria-expanded avec la valeur false au chargement de la page
+  this.domNode.setAttribute('aria-expanded', 'false');
   this.hideContent();
 
   this.domNode.addEventListener('keydown',    this.handleKeydown.bind(this));
@@ -60,13 +60,13 @@ ButtonExpand.prototype.hideContent = function () {
 };
 
 ButtonExpand.prototype.toggleExpand = function () {
-
-  if (this.domNode.getAttribute('data-visible') === 'open') {
-    this.domNode.setAttribute('data-visible', 'close');
+  // Exercice 4 : changement dynamique de la valeur false/true au clic
+  if (this.domNode.getAttribute('aria-expanded') === 'true') {
+    this.domNode.setAttribute('aria-expanded', 'false');
     this.hideContent();
   }
   else {
-    this.domNode.setAttribute('data-visible', 'open');
+    this.domNode.setAttribute('aria-expanded', 'true');
     this.showContent();
   }
 
@@ -110,7 +110,7 @@ ButtonExpand.prototype.handleBlur = function (event) {
 
 window.addEventListener('load', function (event) {
 
-  var buttons =  document.querySelectorAll('button[data-visible][aria-controls]');
+  var buttons =  document.querySelectorAll('button[aria-expanded][aria-controls]');
 
   for (var i = 0; i < buttons.length; i++) {
     var be = new ButtonExpand(buttons[i]);
