@@ -91,7 +91,8 @@
 			parent.insertBefore( required, obj );
 			required.setAttribute( 'id', label );
 			obj.classList.add('required' );
-			obj.setAttribute( 'data-message', label );
+			//Exercice 4 : Ajout d'une propriété aria-describedby aux champs qui affichent des erreurs
+            obj.setAttribute( 'aria-describedby', label );
 		}
 
 		//
