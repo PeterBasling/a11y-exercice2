@@ -35,7 +35,7 @@
 					node.parentNode.removeChild( node );}
 				else if( email.value ) {
 					//Exercice 3 : le message est modifié pour afficher un exemple réel de saisie
-                    errors( email, 'required-email', 'Saisissez un email valide, par exemple jean@dupont.fr' );
+					errors( email, 'required-email', 'Saisissez un email valide, par exemple jean@dupont.fr' );
 
 				}
 				else{
@@ -70,6 +70,9 @@
 			success.appendChild( successText );
 			success.setAttribute( 'class','success' );
 			success.classList.add('a42-bgcolor-c5');
+			//Exercice 4 : pour que la reprise de focus sur le message de succès définie ci-après soit fonctionnelle, on ajoute la propriété tabindex="-1" au conteneur cible
+			success.setAttribute( 'tabindex','-1' );
+			success.setAttribute( 'role','alert' );
 			success.setAttribute( 'id','msg-success' );
 			successmessage.appendChild( success );
 			myForm.remove();
@@ -92,13 +95,13 @@
 			required.setAttribute( 'id', label );
 			obj.classList.add('required' );
 			//Exercice 4 : Ajout d'une propriété aria-describedby aux champs qui affichent des erreurs
-            obj.setAttribute( 'aria-describedby', label );
+			obj.setAttribute( 'aria-describedby', label );
 		}
 
 		//
 		function deleteErrors(){
 			for( var i = 0, len = arrayInput.length; i < len; i++ ){
-				var node = document.getElementById( arrayInput[i].getAttribute( 'data-message' ) );
+				var node = document.getElementById( arrayInput[i].getAttribute( 'aria-describedby' ) );
 				if( node ) {
 					node.parentNode.removeChild( node );
 				}
