@@ -150,7 +150,7 @@
 							<div id="msg-ok"></div>
 
 							<form action="/" class="a42-form-big" id="myForm" novalidate>
-								
+
 								<div>
 									<label>Prénom</label>
 									<input type="text" id="user-first-name" name="user-first-name" />
@@ -171,64 +171,68 @@
 									<textarea name="message" id="message" cols="30" rows="10"></textarea>
 								</div>
 
-								<div>
-									<p><b>Quelle(s) génération(s) de stockage avez-vous utilisée(s) au cours de votre vie&nbsp;?</b></p>
+								<!--  Exercice 3 : L'ensemble des cases à cocher est regroupé dans un élément <fieldset>.
+                                Le titre du regroupement est défini par l'élément <legend>. -->
+								<fieldset>
+									<legend>Quelle(s) génération(s) de stockage avez-vous utilisée(s) au cours de votre vie& ?</legend>
 
 									<p>
-										<input type="checkbox" name="ever"> 
+										<input type="checkbox" name="ever">
 										<span>1re génération (carte et ruban perforés)</span>
 									</p>
 
 									<p>
-										<input type="checkbox" name="ever"> 
+										<input type="checkbox" name="ever">
 										<span>2e génération (disquettes, cassette, disque dur, ...)</span>
 									</p>
-									
+
 									<p>
-										<input type="checkbox" name="ever"> 
+										<input type="checkbox" name="ever">
 										<span>3e génération (CD, DVD, Blue-ray, ...)</span>
 									</p>
 
 									<p>
-										<input type="checkbox" name="ever"> 
+										<input type="checkbox" name="ever">
 										<span>4e génération (clé USB, carte SD, micro SD, SSD, ...)</span>
 									</p>
-									
+
 									<p>
-										<input type="checkbox" name="ever"> 
+										<input type="checkbox" name="ever">
 										<span>5e génération (<span lang="en">Cloud</span> ou autre solution en ligne)</span>
 									</p>
 
-								</div>
-									
-								<div>
-									<p><b>Quelle(s) génération(s) de stockage utilisez-vous au quotidien&nbsp;?</b></p>
+								</fieldset>
+
+								<!--  Exercice 3 : L'ensemble des cases à cocher est regroupé dans un élément <fieldset>.
+                                Le titre du regroupement est défini par l'élément <legend>. -->
+								<fieldset>
+									<legend>Quelle(s) génération(s) de stockage utilisez-vous au quotidien ?</legend>
 
 									<p>
-										<input type="checkbox" name="current"> 
+										<input type="checkbox" name="current">
 										<span>1re génération (carte et ruban perforés)</span>
 									</p>
 
 									<p>
-										<input type="checkbox" name="current"> 
+										<input type="checkbox" name="current">
 										<span>2e génération (disquettes, cassette, disque dur, ...)</span>
 									</p>
-									
+
 									<p>
-										<input type="checkbox" name="current"> 
+										<input type="checkbox" name="current">
 										<span>3e génération (CD, DVD, Blue-ray, ...)</span>
 									</p>
 
 									<p>
-										<input type="checkbox"  name="current"> 
+										<input type="checkbox"  name="current">
 										<span>4e génération (clé USB, carte SD, micro SD, SSD, ...)</span>
 									</p>
-									
+
 									<p>
-										<input type="checkbox" name="current"> 
+										<input type="checkbox" name="current">
 										<span>5e génération (<span lang="en">Cloud</span> ou autre solution en ligne)</span>
 									</p>
-								</div>
+								</fieldset>
 
 								<p>
 									<input type="submit" value="Répondre à l'enquête" id="sendBtn" aria-label="envoyer mes réponses à l'enquête" />
