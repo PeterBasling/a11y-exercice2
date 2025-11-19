@@ -34,14 +34,15 @@
 				if( node ) {
 					node.parentNode.removeChild( node );}
 				else if( email.value ) {
-					errors( email, 'required-email', 'Saisissez un email valide' );
-					
+					//Exercice 3 : le message est modifié pour afficher un exemple réel de saisie
+                    errors( email, 'required-email', 'Saisissez un email valide, par exemple jean@dupont.fr' );
+
 				}
 				else{
 					errors( email, 'required-email', msg );
-					
+
 				}
-				
+
 			}
 
 			if(( !nom.value ) && ( !email.value ) ) {
@@ -81,7 +82,7 @@
 		function errors( obj, label, text ){
 			var text = document.createTextNode( text );
 			var required = document.createElement( 'span' );
-			var span = document.createElement( 'span' );			
+			var span = document.createElement( 'span' );
 			var parent = obj.parentNode;
 			required.appendChild( span );
 			span.appendChild( text );
@@ -91,9 +92,9 @@
 			required.setAttribute( 'id', label );
 			obj.classList.add('required' );
 			obj.setAttribute( 'data-message', label );
-		}	
-		
-		// 
+		}
+
+		//
 		function deleteErrors(){
 			for( var i = 0, len = arrayInput.length; i < len; i++ ){
 				var node = document.getElementById( arrayInput[i].getAttribute( 'data-message' ) );

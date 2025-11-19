@@ -154,19 +154,19 @@
                             Les indications de champs obligatoires sont faites au moyen d'astérisques dans les étiquettes, et d'un texte visible précédent qui définit l'astérisque.
                             Les propriétés aria-required sont donc non obligatoires mais sont exploitées par le script JS pour la gestion des erreurs (NE PAS LES SUPPRIMER). -->
 							<form action="/" class="a42-form-big" id="myForm" novalidate>
-
+								<p class="a42-required">* champs obligatoires</p>
 								<p>
 									<label for="user-first-name">Prénom</label>
 									<!--  Exercice 3 : Des propriétés autocomplete sont définies sur les champs de saisie Prénom, nom et adresse email. -->
 									<input type="text" id="user-first-name" autocomplete="given-name" name="user-first-name" />
 								</p>
 								<p>
-									<label for="user-name">Nom </label>
-									<input type="text" id="user-name" autocomplete="family-name" name="user-name"/>
+									<label for="user-name">Nom <span class="a42-required">*</span></label>
+									<input type="text" id="user-name" aria-required="true" autocomplete="family-name" name="user-name"/>
 								</p>
 								<p>
-									<label for="user-email">Adresse <span lang="en">email</span></label>
-									<input type="email" id="user-email" name="user-email"  autocomplete="email" />
+									<label for="user-email">Adresse <span lang="en">email</span><span class="a42-required">*</span></label>
+									<input type="email" id="user-email" name="user-email"  aria-required="true"  autocomplete="email" aria-describedby="help-message"/>
 								</p>
 								<!-- Exercice 2 : Ajout d'un passage de texte indiquant le format attendu. Ce passage de texte est lié au champ email par la propriété aria-describedby. -->
 								<span class="help-message" id="help-message"><sub><i>format : nomprenom@domain.com</i></sub></span>
